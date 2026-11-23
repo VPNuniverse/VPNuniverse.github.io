@@ -22,19 +22,19 @@ This page is a focused streaming add-on to the main [VPN Universe comparison](..
 | Best one-year value test | [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=streaming&data2=table) | Start here when you want to test the real streaming app without paying the premium price first. |
 | Best premium fallback | [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1) | Move here when app polish, support, or a difficult TV setup justifies the higher price. |
 | Best for households | [Surfshark](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en) | Unlimited devices make it practical for families, shared apartments, and multiple TVs. |
-| Best short compatibility test | [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | The three-day trial requires PayPal pre-approval and becomes paid without timely cancellation; check the amount and deadline first. |
+| Best short compatibility test | [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | The trial requires PayPal pre-approval and can become paid without timely cancellation; confirm its exact duration, amount, and deadline first. |
 
 ## Disney+ First: What to Click If This Is Your Main Problem
 
 If your real problem is **Disney+**, do not buy a VPN only because a review says "fastest VPN." Disney+ failures usually look like one of these: the app opens but playback fails, the catalog changes after login, a server works in the browser but not on Fire TV, or the VPN IP gets blocked after a few sessions.
 
-For a normal US or Canada streaming test, the most practical first move is [StrongVPN for Disney+ testing](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=streaming&data2=disney_first). It is the value pick on this page: cheaper than premium-first options for a one-year plan, simple enough for daily use, and worth testing during the refund window before you pay more for a brand-name VPN.
+For a normal US or Canada streaming test, start with [StrongVPN for Disney+ testing](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=streaming&data2=disney_first) because it is the page's lower-cost one-year option. Keep it only if Disney+, the device, and the route you actually use pass during the refund window.
 
 Choose [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1) if you care more about premium app polish, support, and paying extra for fewer manual fixes. Choose [Surfshark](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en) if your household needs many devices at once. Use [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) only for a short test after confirming the PayPal authorization, post-trial charge, and cancellation deadline.
 
 | Disney+ Situation | Best First Move | Why |
 |---|---|---|
-| You want one paid VPN mainly for Disney+ and everyday browsing | [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=streaming&data2=disney_value) | Best value-first click: test Disney+, Netflix, Hulu, and public Wi-Fi without premium pricing. |
+| You want one paid VPN mainly for Disney+ and everyday browsing | [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=streaming&data2=disney_value) | Lower-cost first-year test: verify Disney+, Netflix, Hulu, and your normal network before keeping it. |
 | Disney+ is mission-critical and you want the smoothest premium app | [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1) | Better if you are willing to pay more for app polish, support, and broad streaming guidance. |
 | Multiple TVs, tablets, phones, and laptops need streaming coverage | [Surfshark](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en) | Unlimited devices can matter more than single-device speed for families. |
 | You are not sure Disney+ will work on your exact network | [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | Short trial mindset: test first, then decide whether to buy a longer plan. |
@@ -70,15 +70,17 @@ For streaming, raw peak speed is less important than consistency. HD video norma
 
 <img src="../image/speed_test/vpn_speed_test_combined.png" alt="Daily VPN speed test chart for streaming VPN comparison" width="1000"/>
 
+The chart does not yet answer the most useful route questions. We still need like-for-like tests for US East, US West, and Tokyo, including the no-VPN baseline, VPN latency, download and upload, server reconnection, and 20 minutes of playback on the same account and device. Treat the current graphic as a broad comparison until those route results exist.
+
 ## Overall Streaming Connection Chart
 
-This combined chart gives a quick view of connection success patterns across the VPNs tracked by VPN Universe. Use it as a directional signal, then verify with your own target platform before committing to a long plan.
+This combined chart is a project reference for comparing the same four providers. It is not a verified current success rate for every streaming service, city, or ISP. Use it to choose what to test, then verify the target platform before committing to a long plan.
 
 <img src="../image/speed_test/vpn_combined_success.png" alt="Combined VPN streaming connection success chart" width="1000"/>
 
 ## Netflix and Disney+ Connection Checks
 
-Streaming platforms can block VPN IPs, rotate restrictions, or show different libraries depending on region. These charts are generated from the VPN Universe automation and should be read as practical connection checks, not a permanent guarantee that any one server will always work.
+Streaming platforms can block VPN IPs, rotate restrictions, or show different libraries depending on region. These project-generated charts are comparison visualizations, not proof that a particular server currently opens Netflix or Disney+. The decisive result is a same-day playback test on your own account and device.
 
 ### Netflix Connection Success
 

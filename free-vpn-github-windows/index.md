@@ -67,6 +67,8 @@ The chart below is refreshed by the main project. It is a trend comparison, not 
 
 ![Daily VPN speed comparison for Windows users](../image/speed_test/vpn_speed_test_combined.png)
 
+City-level evidence still needs a separate, controlled run. The next Windows matrix should compare US East, US West, and Tokyo with the same laptop, protocol, time window, and base connection, recording latency, download, upload, reconnect behavior, and the target app. Until that test exists, use the chart to compare broad trends only.
+
 [See the full daily VPN comparison and test methodology](../#latest-vpn-speed-test-chart).
 
 ## Common mistakes

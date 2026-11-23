@@ -15,6 +15,8 @@ The chart is useful because all four providers are followed under the same proje
 
 <img src="./image/speed_test/vpn_speed_test_combined.png" alt="Daily VPN speed test chart comparing StrongVPN, ExpressVPN, Surfshark, and FlowVPN" width="1000"/>
 
+The next useful step is a controlled route test, not another broad claim. We still need comparable runs from **US East**, **US West**, and **Tokyo**, using the same device, protocol, time window, and base connection. Each run should record no-VPN latency and speed, VPN latency and speed, reconnect behavior, and a 20-minute playback check. Until those runs exist, the chart should not be read as proof that one provider is fastest in a particular city.
+
 StrongVPN does not need to win the speed chart to remain first. It needs enough sustained performance for the target use while keeping the one-year cost lower. ExpressVPN is the premium fallback; Surfshark is the multi-device choice; FlowVPN is the short test.
 
 ## First identify what the GitHub result actually is
@@ -64,7 +66,7 @@ A free option may be enough for basic browsing. A paid service becomes easier to
 | 1 | [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=vpnuniverse&data2=hero_table) | You want a straightforward one-year purchase and it passes your Windows, streaming, or travel test | Your required app fails during the refund window or the checkout total changes |
 | 2 | [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1) | App polish, support, and broad device documentation justify a higher price | StrongVPN already passes the same test and you do not need the extra support |
 | 3 | [Surfshark](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en) | Unlimited simultaneous connections change the cost for your household | You only protect one or two devices or do not want a long upfront term |
-| 4 | [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | You can use its three-day trial immediately to test a difficult network | You cannot test before the trial ends or the post-trial charge is unclear |
+| 4 | [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | You can use its short trial to test a difficult network | You cannot confirm the exact trial end, post-trial charge, and cancellation route before starting |
 
 ## Price and commitment check
 
@@ -75,7 +77,7 @@ Prices change by landing page, tax, country, and renewal. The figures below sepa
 | [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=vpnuniverse&data2=price) | Current annual checkout reference: US$53.99 for the first year (about US$4.50/month), then US$89.99/year before tax | The clearest one-year value test and clearly cheaper than a normal one-year ExpressVPN purchase |
 | [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1) | Public Basic reference: US$2.99/month; US$83.72 for the first 28 months, then US$99.95/year; tax may apply | Pay the premium for app quality and support, not because the logo alone guarantees your stream |
 | [Surfshark](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en) | Public Starter reference: US$2.49/month; US$67.23 for the first 27 months, plus VAT/tax where applicable | Household value only if you need unlimited devices and accept the longer prepayment |
-| [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | Affiliate page: three-day free trial through a PayPal pre-approved payment; confirm the post-trial charge and cancellation deadline before activation. Public plan reference: US$6.99 monthly, or US$39.99 for the first year and US$49.99/year on renewal | Useful as a short network test or backup only when you can evaluate it immediately |
+| [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | Affiliate page: a short trial through a PayPal pre-approved payment; confirm the exact duration, post-trial charge, and cancellation deadline before activation. Public plan reference: US$6.99 monthly, or US$39.99 for the first year and US$49.99/year on renewal | Useful as a short network test or backup only when you can evaluate it immediately |
 
 ## North America test matrix
 
@@ -162,19 +164,19 @@ These guides do not change the provider order used on this site. They narrow the
 #### 2.1 [StrongVPN – One-Year Value Test](#strongvpn-recommendation)
 #### 2.2 [ExpressVPN – Premium Stability and Current Official Offer](#expressvpn-current-official-offer)
 #### 2.3 [Surfshark – Unlimited Device Connections](#surfshark-unlimited-connections)
-#### 2.4 [FlowVPN – 3-Day Trial](#flowvpn-3-day-free-trial)
+#### 2.4 [FlowVPN – Short Trial](#flowvpn-3-day-free-trial)
 #### 2.5 [Privacy Policy Analysis & Comparison of Top VPN Providers](#privacy-policy-comparison-vpn-providers)
 ### 3. [StrongVPN – Step-by-Step Guide with International Payments](#strongvpn-international-payment-tutorial)
 #### 3.1 [Step-by-Step Guide: Setting Up StrongVPN on Mobile Devices (Android & iOS)](#tutorial-de-configuracion-de-strongvpn-en-androidios)
 ### 4. [ExpressVPN Purchase Guide – Check the Current Official Offer](#expressvpn-purchase-tutorial)
 #### 4.1 [ExpressVPN Setup Guide – PC, Mobile & Tablet](#expressvpn-setup-tutorial)
 ### 5. [Surfshark – Quick Purchase Guide (Unlimited Devices Deal)](#surfshark-purchase-tutorial)
-### 6. [FlowVPN – 3-Day Trial & Purchase Guide](#flowvpn-purchase-and-free-trial-tutorial)
-### 7. [VPN Downloads and Services to Avoid](#vpn-avoid-list)
+### 6. [FlowVPN – Short Trial & Purchase Guide](#flowvpn-purchase-and-free-trial-tutorial)
+### 7. [VPN Warning Signs Before Downloading or Paying](#vpn-avoid-list)
 ### 8. [VPN Recommendation Standards & Must-Have Features](#vpn-recommendation-standards-and-essential-features)
 ### 9. [Essential VPN Knowledge Everyone Should Understand](#essential-vpn-knowledge-you-need-to-know)
 #### 9.1 [Double or Multi-Hop VPNs – How & Why to Use Them](#double-multi-hop-vpn-uses-benefits)
-#### 9.2 [How VPNs Impact Internet Speed – Real Talk](#vpn-impact-on-network-speed)
+#### 9.2 [How VPNs Affect Internet Speed](#vpn-impact-on-network-speed)
 #### 9.3 [Differences Between "Access Software" & True VPNs](#differences-between-access-software-and-vpns)
 #### 9.4 [When It Makes Sense to Switch VPN Providers](#how-to-rotate-vpn-providers-for-better-security)
 ### 10. [What You Can Do with a VPN + Important Precautions](#what-you-can-do-with-a-vpn-and-precautions)
@@ -185,15 +187,15 @@ These guides do not change the provider order used on this site. They narrow the
 #### 12.1 [How to Fix VPN Connection Drops & Interruptions](#how-to-fix-vpn-connection-drops)
 #### 12.2 [How to Keep Your VPN Always On & Reliable](#how-to-keep-vpn-always-active)
 ### 13. [Free VPN Risks and Accountable Alternatives](#risks-of-free-vpns-why-we-dont-recommend-them)
-### 14. [Why Building Your Own VPN Is Not Recommended](#why-not-build-your-own-vpn)
+### 14. [Running Your Own VPN: Benefits and Trade-offs](#why-not-build-your-own-vpn)
 ### 15. [VPN Features for Gaming](#vpn-features-for-gaming)
 ### 16. [Step-by-Step Guide: Watching Global Streaming Content with a VPN](#guide-to-streaming-with-vpn)
 #### 16.1 [How Netflix & Hulu Detect & Block VPN Connections](#how-netflix-and-hulu-detect-and-block-vpns)
-### 17. [Detailed VPN Speed Test Report (Fresh Daily Update – November 20, 2026)](#detailed-vpn-speed-test-report)
-#### 17.1 [Connection Success Rates by Continent](#vpn-connection-success-rates-by-continent)
+### 17. [Detailed VPN Speed Reference (Fresh Daily Update – November 20, 2026)](#detailed-vpn-speed-test-report)
+#### 17.1 [Connection Reference by Continent](#vpn-connection-success-rates-by-continent)
 #### 17.2 [VPN Speed Tests Across Global Regions](#vpn-speed-tests-global-regions)
-#### 17.3 [Netflix Connection Success Rates by Continent](#netflix-connection-success-rates-by-continent)
-#### 17.4 [Disney+ Connection Success Rates by Continent](#disney-plus-connection-success-rates-by-continent)
+#### 17.3 [Netflix Regional Connection Reference](#netflix-connection-success-rates-by-continent)
+#### 17.4 [Disney+ Regional Connection Reference](#disney-plus-connection-success-rates-by-continent)
 ### 18. [VPN Installation Tutorial on Linux](#vpn-installation-tutorial-on-linux)
 ### 19. [Apps & Services That Can Block or Restrict VPNs](#apps-and-services-that-may-block-vpns)
 ### 20. [BitTorrent with VPN – Setup & Best Practices](#bittorrent-with-vpn-setup-tips)
@@ -272,25 +274,22 @@ StrongVPN publishes network, protocol, device, and privacy information on its of
 
 #### How Fast Is StrongVPN Really?
 
-The recorded tests below used 1 Gbps lines and several measurement tools. They describe those test routes and should not be treated as a promise for another ISP, city, or server.  
-- OpenVPN: 230–240 Mbps (US) — plenty for HD/4K streaming  
-- IKEv2: 260–280 Mbps — very close to premium levels  
-- WireGuard: 270–300 Mbps (US), up to 450 Mbps (UK) — in earlier tests we even hit 600+ Mbps  
+The current project charts are broad comparisons, not verified city-level results. The practical question is whether StrongVPN sustains enough speed on the device and route you actually use.
 
-The practical question is whether the service sustains enough speed on the device and route you actually use. Test that route during the refund window.
+The next controlled matrix should compare US East, US West, and Tokyo with the same device, protocol, time window, and base connection. Record the no-VPN baseline, VPN latency, download, upload, reconnection behavior, and a 20-minute real-app check. Until those runs exist, this page should not publish a city speed winner.
 
 **12 simultaneous connections:** StrongVPN currently documents support for up to 12 active devices. Confirm that limit when purchasing.
 
 ### StrongVPN Key Features
 
-- Wide platform support: Apps for iOS, Android, macOS, Windows, plus Linux & router guides
+- Apps or setup guides for major desktop, mobile, TV, and router environments; verify the current list
 - Up to 12 simultaneous connections
 - Streaming compatibility must be tested with your own account and device
 - Check whether any bundled storage benefit is still included in the live annual offer
-- 950+ servers worldwide
-- Protocols: WireGuard, OpenVPN, IKEv2, L2TP/IPsec, SSTP
+- Check the current server locations in the provider's live network list
+- Multiple protocols are documented; confirm which are available on your device
 - Check the current refund or trial terms before paying
-- 24/7 expert live chat & email support
+- Live chat and email support; test the advertised availability before the refund deadline
 - Provider-stated no-activity-logs policy; review the current policy and available external evidence
 - Lower first-year total than the ExpressVPN reference above; renewal pricing is different
 - Payment options vary by checkout country and should be confirmed before submitting
@@ -332,10 +331,10 @@ The trade-off is price. Verify that the specific feature or support difference i
 - Apps and setup documentation for a wide range of devices
 - Lightway and OpenVPN protocol options on supported platforms
 - Check the current refund or trial terms before paying
-- **24/7 live chat support** (real humans, not bots)
-- Native apps for Windows, macOS, iOS, Android, Linux, plus routers, consoles, smart TVs, and more
-- Accepts multiple currencies, including Bitcoin
-- Industry-leading encryption (AES-256-GCM, Lightway protocol)
+- Live chat and email support; check current availability
+- Apps and setup documentation for major desktop, mobile, TV, router, and console environments
+- Payment methods vary by country and checkout
+- Lightway and OpenVPN options on supported platforms; verify current security documentation
 
 **Current offer note**: ExpressVPN now changes offers by plan tier, country, device, and seasonal campaign. Use our link to open the current official offer, then confirm the Basic/Advanced/Pro price, refund terms, payment method, tax, and renewal price before paying. They commonly support credit cards, PayPal, Bitcoin, and other regional options, but checkout is the source of truth.
 
@@ -373,18 +372,18 @@ Streaming compatibility changes as services update their detection systems. Surf
 - Streaming support that must be checked on the required service and device
 - Flexible payments: credit cards, PayPal, crypto, Amazon Pay, Google Pay
 - Helpful 24/7 customer support
-- 3,200+ servers in 65 countries with unlimited simultaneous connections
+- Check the current server and country list; unlimited simultaneous connections remain the main household distinction
 - **Unlimited devices** — cover your whole household (phones, laptops, TVs, etc.)
 - Check the current refund or trial terms before paying
 - Long-term promos are usually the lowest-price option; confirm the final USD total, tax, add-ons, and renewal before paying
-- Surfshark Nexus (advanced features like IP Rotator for automatic IP changes every few minutes without disconnecting, plus more tools added over time)
+- Surfshark Nexus features vary by app and plan; check the current product documentation
 
 <a name="flowvpn-3-day-free-trial"></a>
-### 4. [FlowVPN – 3-Day Trial](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github)
+### 4. [FlowVPN – Short Trial](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github)
 
 <img src="./image/speed_test/login.jpg" alt="FlowVPN login" width="1000"/>
 
-**FlowVPN** is included for its **three-day free trial**, which the current signup page says is activated through a PayPal pre-approved payment. Confirm trial eligibility, the post-trial charge, and the cancellation deadline before starting.
+**FlowVPN** is included as a short-trial option. Its pages have not always described the trial length consistently, and signup uses a PayPal pre-approved payment. Confirm the exact end time, post-trial charge, and cancellation route on the activation screen before starting.
 
 Use the project speed chart to compare FlowVPN under the same test framework as the other providers. Your own result can differ by network and server, so the trial is most useful when you can test immediately.
 
@@ -392,15 +391,15 @@ Use the project speed chart to compare FlowVPN under the same test framework as 
 
 #### FlowVPN Key Features
 
-- **3-day free trial** — use the published trial window for a focused compatibility test
+- **Short trial** — confirm the exact duration and use the displayed window for a focused compatibility test
 - Confirm the PayPal authorization, post-trial charge, and cancellation deadline
-- Compare its measured results with the other providers in the project charts
+- Compare the project charts as broad references, then test the actual route and device
 - Payment options and support availability should be confirmed on the live signup page
 - Wide range of protocols: IPSec IKEv1/IKEv2, WireGuard, OpenVPN, L2TP, PPTP, plus custom SSL and FlowTCP
 - Server availability in the locations you need should be checked in the current app or provider list
 - Native apps for Windows, macOS, iOS, iPad, Android
 - Confirm the current simultaneous-device limit before subscribing
-- Special discounts for students and educators
+- Check the live signup page for any eligibility-based discount
 
 ### Privacy Snapshot Before Buying
 <a name="privacy-policy-comparison-vpn-providers"></a>
@@ -454,7 +453,7 @@ Open the deal page: [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan
 - Open the Google Play Store and search for "StrongVPN".
 - Tap "Install" to download the official app.
 - Launch the app, enter your username and password, then hit "Log In".
-- Tap "Best Available Location" for the fastest auto-connect, or choose a specific country/server manually.
+- Tap "Best Available Location" for an automatic choice, or choose the country you actually need. Compare the route rather than assuming the automatic result is fastest.
 
 #### 3. Install & Connect on iOS (iPhone/iPad)
 - Open the App Store and search for "StrongVPN".
@@ -499,12 +498,12 @@ Use our link: [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFW
 #### 2. Install & Connect on PC (Windows/macOS)
 - Log in to the ExpressVPN website, download the app for your OS.
 - Run the installer and follow the quick prompts.
-- Open the app, log in, and connect with "Smart Location" (auto-picks the fastest) or choose any server manually.
+- Open the app, log in, and connect with "Smart Location" for an automatic choice, or select the country you actually need.
 
 #### 3. Install & Connect on Mobile (Android/iOS)
 - From your phone, visit the ExpressVPN site (or search the app store), download the official app.
 - Launch it, log in with your credentials.
-- Hit "Smart Location" for instant best connection, or pick a country/server from the full list.
+- Use "Smart Location" for an automatic choice, or pick the country you actually need. Verify the result on your network.
 
 #### 4. Install & Connect on Tablet (iPad/Android Tablet)
 - Same as mobile: Visit the site from your tablet, download the app (or grab from store).
@@ -535,12 +534,12 @@ Use an email address you can access, then select one of the methods currently di
 After signup, test the VPN on your real devices during the refund window: laptop, phone, TV, router, and the streaming apps you use most.
 
 <a name="flowvpn-purchase-and-free-trial-tutorial"></a>
-## FlowVPN – 3-Day Trial & Purchase Guide
+## FlowVPN – Short Trial & Purchase Guide
 
-FlowVPN is useful for a short compatibility test through its **three-day free trial**. The current signup page says the trial uses a PayPal pre-approved payment, so confirm the post-trial charge and cancellation deadline before activating it.
+FlowVPN is useful for a short compatibility test. Because its published trial length can vary by page, confirm the exact duration, post-trial charge, and cancellation deadline on the PayPal authorization screen before activating it.
 
 ### Step 1: Start the Free Trial
-Open our link: [FlowVPN – 3-Day Trial](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github)  
+Open the signup page: [FlowVPN – Short Trial](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) and confirm the exact duration shown before authorizing payment.
 Enter an email address you can access, create a password, and review the PayPal authorization before continuing.  
 <img src="./image/flowvpn/3-1.PNG" alt="FlowVPN Sign-Up Screen" width="1000"/>
 
@@ -555,7 +554,7 @@ Choose the app for your device, install it from the official source, log in with
 
 ### FlowVPN trial checklist
 
-- **3-day free trial** — use it immediately for the devices and network you need to verify
+- **Short trial** — verify the displayed duration, then use it immediately on the devices and network you need to test
 - PayPal pre-approved payment — confirm cancellation and post-trial billing before activation
 - Compare the project speed results with your own connection
 - Check support availability and payment terms for your region
@@ -563,26 +562,23 @@ Choose the app for your device, install it from the official source, log in with
 - Check the current server list for the countries you need
 - Apps for Windows, macOS, iOS, iPad, Android
 - Confirm the current simultaneous-device limit before starting the trial
-- Special student/educator discounts
+- Check the live signup page for any eligibility-based discount
 
 ![FlowVPN Speed Test Results](./image/speed_test/download.jpg)
 
 <a name="sensitive-period-vpn-connection-tips"></a>
-## VPN Connection Issues During Sensitive Periods & Pro Tips
+## VPN Connection Troubleshooting
 
-In high-restriction or "sensitive" periods (e.g., political events, major updates, or regional crackdowns), some VPNs can experience temporary blocks or slowdowns. Here's how to stay connected:
+A failed connection can come from the base network, captive-portal login, a busy VPN server, protocol compatibility, an app update, or operating-system settings. Work through one change at a time:
 
-- **Best Backup Options**: FlowVPN (with its custom protocols like FlowTCP & SSL) often works when others struggle — use the free trial to test during these times.
-- **StrongVPN & Surfshark** usually recover fastest with frequent server refreshes.
-- **ExpressVPN** is the premium fallback when app polish, support, and device coverage justify the higher total.
-- **Pro Tips**:
-  - Switch protocols (WireGuard first, then IKEv2/OpenVPN).
-  - Try different servers (US/UK/Hong Kong often stay open longer).
-  - Use obfuscation/camouflage modes if available.
-  - Have 2–3 VPNs ready (e.g., Surfshark for daily, FlowVPN as emergency backup).
-  - Download apps & configs **before** any restrictions tighten.
+1. Disconnect the VPN and confirm that the base connection and target service work.
+2. On hotel, airport, or campus Wi-Fi, finish the portal login before reconnecting the VPN.
+3. Try another server in the same country.
+4. Try another protocol offered by the current app.
+5. Update and restart the app and device.
+6. Retest the target app, then contact support before the refund or trial deadline if the problem remains.
 
-With these checks, you can compare price, device limits, refund terms, privacy policy, and streaming reliability without relying on hype.
+Do not buy several long-term subscriptions as a first troubleshooting step. Add a second provider only when the failed condition is clear and the second service has a separate role.
 ### Detailed Privacy Evidence and Limitations
 <a name="privacy-policy-comparison-vpn-providers"></a>
 
@@ -616,7 +612,7 @@ Surfshark's Trust Center lists Deloitte no-logs assurance reports from 2023 and 
 Always double-check the latest policies directly on each site before committing, especially if you use the VPN for work, travel, or public Wi-Fi.
 
 <a name="vpn-avoid-list"></a>
-### VPN downloads and services to avoid
+### VPN warning signs before downloading or paying
 
 Avoiding a VPN should depend on verifiable warning signs, not an unsupported blacklist. Stop and investigate when you see any of the following:
 
@@ -642,8 +638,8 @@ Use criteria that can be checked before purchase and tested before the refund wi
 #### 1. Identifiable operator and maintained software
 The provider or project should publish current apps, release notes, support contacts, privacy terms, and a clear explanation of who operates the servers. Company size alone does not prove quality, but abandoned software and anonymous infrastructure are avoidable risks.
 
-#### 2. Personal Real-World Testing & Daily Use
-The project compares daily speed checks, app behavior, streaming tests, refund terms, privacy documentation, and support routes. Use the charts as one input and repeat the important tests on your own network.
+#### 2. Repeatable checks and current documentation
+The project compares its recurring reference charts with app behavior, refund terms, privacy documentation, and support routes. The charts are one input, not a substitute for testing the route, device, and service you actually need.
 
 #### Essential Features Breakdown
 
@@ -670,8 +666,8 @@ The project compares daily speed checks, app behavior, streaming tests, refund t
 
 #### Advanced Privacy & Security Features
 
-7. **Strict No-Logs Policy**  
-   The cornerstone of privacy: No recording of your activity, IPs, timestamps, or DNS queries. Hard to independently verify, so trust comes from jurisdiction, audits, and track record. We've already flagged providers caught logging/selling data — avoid them (see our "Avoid" list).
+7. **A privacy policy whose scope can be checked**
+   Read what the provider says it does not retain, what account or diagnostic data it does retain, and whether a recent audit or transparency report covers the same systems you plan to use. A "no-logs" label by itself is not enough.
 
 8. **Flexible Payment Options**  
    Credit/debit cards (Visa/MasterCard, including international), PayPal, Bitcoin, Google Pay, Amazon Pay — the more global options, the better for users worldwide.
@@ -682,12 +678,12 @@ The project compares daily speed checks, app behavior, streaming tests, refund t
 10. **Diverse Protocol Support**  
     WireGuard is often efficient, OpenVPN offers broad compatibility, and IKEv2 can reconnect well on mobile networks. Provider-specific protocols such as Lightway may also be useful. Avoid PPTP for sensitive traffic.
 
-11. **Auto-Connect & Kill Switch**  
-    Auto-connect on startup/Wi-Fi → never unprotected. **Kill Switch** (network lock) cuts internet instantly if VPN drops — non-negotiable for privacy.
+11. **Auto-connect and kill-switch behavior**
+    Auto-connect can reduce accidental use of an untrusted network. A kill switch is valuable when an interrupted tunnel must not fall back to the normal route, but its scope varies by app and operating system. Test it before relying on it.
 
 These checks reduce avoidable risk, but no checklist guarantees that a provider will work on every network or service.
 
-The order remains StrongVPN for a one-year value test, ExpressVPN when premium support and app polish justify the price, Surfshark for unlimited devices, and FlowVPN for a three-day compatibility trial.
+The order remains StrongVPN for a one-year value test, ExpressVPN when premium support and app polish justify the price, Surfshark for unlimited devices, and FlowVPN for a short compatibility trial whose exact terms should be checked before activation.
 
 Ready to compare? Use the links above, test during the refund period, and keep the VPN only if it works on your actual devices.
 
@@ -695,7 +691,7 @@ Ready to compare? Use the links above, test during the refund period, and keep t
 ### VPN Server Analysis – Practical Tips & Insights
 <a name="vpn-server-analysis-practical-tips"></a>
 
-Server distribution is one of the biggest factors in real-world VPN performance. More servers = better, but **location**, **quality**, and **coverage** matter far more than raw numbers. The closer you are to a server (geographically), the lower your latency and the faster your speeds — simple physics.
+Server count is only a rough inventory number. Routing, peering, congestion, server capacity, protocol, and the distance between you, the VPN server, and the destination can matter more. A nearby server often lowers latency, but the only dependable answer comes from testing the exact route you intend to use.
 
 #### How to Fix VPN Connection Drops & Interruptions
 <a name="how-to-fix-vpn-connection-drops"></a>
@@ -744,22 +740,16 @@ If you need the VPN active whenever a device joins an untrusted network, configu
 6. **Choose the Right Protocol for Your Scenario**  
    WireGuard for speed/stability, IKEv2 for mobile, OpenVPN TCP for very shaky connections.
 
-Adapt these to your setup — you'll stay protected 24/7 with minimal hassle.
+Adapt these checks to your setup. They reduce accidental fallback, but no configuration eliminates every interruption or risk.
 
 #### Physical vs. Virtual Servers – What You Need to Know
-Physical servers = real hardware in the location advertised (best for speed & low latency).  
-Virtual servers = software simulations hosted elsewhere (used when physical setup is impossible due to laws, costs, or restrictions).  
-**ExpressVPN** uses some virtual locations transparently (e.g., Algeria, India) — you still get the advertised IP, but the actual hardware is in a nearby stable country. Speeds are usually excellent anyway.  
-Most users won't notice — just know it's common among top providers for global coverage.
+A physical location places the server hardware in the displayed country. A virtual location can provide an IP for one country while the hardware is hosted elsewhere. Neither design is automatically faster or safer. Check the provider's location disclosure, then measure the route you actually need.
 
 #### Streaming-Optimized (Multimedia) Servers
-These are specially tuned for high-bandwidth tasks like Netflix, YouTube, Disney+, HBO Max. They handle massive traffic without throttling, and many use obfuscation to hide VPN usage — helping bypass streaming blocks.  
-All our picks (especially ExpressVPN & Surfshark) have dedicated streaming servers — auto-selected or labeled in-app.
+Streaming support and server labels change. Check the current app or provider documentation, then test the exact service instead of assuming that a labeled server will work.
 
 #### P2P / Torrent-Friendly Servers
-Optimized for file sharing (torrents, direct downloads). They offer higher bandwidth, port forwarding (on some), and extra privacy layers.  
-**Surfshark** and **StrongVPN** allow P2P on most/all servers. **ExpressVPN** supports it everywhere with excellent speeds.  
-Always use these for torrenting to avoid ISP throttling or warnings.
+P2P policy, allowed servers, port behavior, and interface binding vary by provider and app. Check the current official terms and use P2P only for lawful sharing. A VPN changes the visible IP and encrypts traffic to its server; it does not guarantee that an ISP will never manage traffic or that a legal notice cannot occur.
 
 **Bottom Line (2026)**: Server count alone is a weak buying signal. Focus on **location proximity**, **protocol flexibility**, official device support, the live contract, and whether the service passes your own refund-window check.  
 
@@ -849,7 +839,7 @@ Enter your email and password (sent during signup).
 <img src="./image/strong/s8.PNG" alt="StrongVPN Login" width="1000"/>
 
 #### Step 4: Connect
-Use "Best Available Location" for auto-fastest, or pick manually. Top stable picks from tests: UK, Japan, Australia, Singapore, US West. Click Connect — you're live!  
+Use "Best Available Location" for an automatic choice, or select the country you actually need. The best route depends on your location and destination; UK, Japan, Australia, Singapore, and US West still require the same controlled test rather than a blanket stability claim.
 <img src="./image/strong/3.PNG" alt="StrongVPN Server Selection" width="1000"/>
 
 ### ExpressVPN Installation Tutorial
@@ -889,7 +879,7 @@ Click "Quick-connect" or choose a location from the sidebar. After the status ch
 <img src="./image/surfshark/7.png" alt="Surfshark Connected" width="1000"/>
 
 ### FlowVPN Installation Tutorial
-Useful for a focused three-day trial test.
+Useful for a focused short trial after confirming the exact end time and post-trial charge.
 
 #### Step 1: Download
 After signup/trial: Download from official site (Windows example).  
@@ -938,7 +928,7 @@ Check these limits before using a free option:
 
 Proton VPN Free is included near the top as an accountable starting point with published limits. Unknown public servers should be reserved for disposable, low-risk testing, not payments, work, primary accounts, or private messages.
 
-## Why Building Your Own VPN Is Not Recommended
+## Running Your Own VPN: Benefits and Trade-offs
 <a name="why-not-build-your-own-vpn"></a>
 
 Running your own WireGuard or OpenVPN server can be useful when you trust the hosting account and need a private route back to a known network. It is not the same product as a commercial VPN with many exit locations and support.
@@ -1044,7 +1034,7 @@ Paid VPNs fail less often, but when they do, follow this troubleshooting order (
    - Provide: device/OS, error message, what you've tried.
    - They often diagnose remotely, send custom configs, or refund if unfixable.
 
-Most issues resolve in minutes with support. If it still fails, switch to your backup VPN (always have 2–3 installed).  
+If the checks above do not resolve the issue, contact support before the refund deadline. A second VPN is only worth keeping when a separate use case justifies its additional cost.
 
 You now have enough context to pick a paid VPN, test it carefully, and keep only the option that works in your real environment.
 
@@ -1053,59 +1043,57 @@ You now have enough context to pick a paid VPN, test it carefully, and keep only
 ### Double or Multi-Hop VPNs – How & Why to Use Them
 <a name="double-multi-hop-vpn-uses-benefits"></a>
 
-A double (or multi-hop) VPN routes your traffic through **two or more servers** instead of one — your connection goes: You → Server 1 → Server 2 → Internet. This adds an extra layer of protection, though it usually reduces speed a bit.
+A double or multi-hop VPN routes traffic through more than one provider-controlled server. This changes the trust and routing model, but it also adds latency and complexity.
 
 #### Key Advantages
-1. **Stronger Privacy & Anonymity**  
-   Your real IP is hidden behind the first server, so even if the second server is compromised or subpoenaed, it only sees the first server's IP — not yours. Makes tracing your activity extremely difficult.
+1. **Separation between entry and exit servers**
+   The exit server normally sees the entry server rather than the user's public IP. This can be useful for a defined threat model, but it does not make account activity or a compromised device anonymous.
 
-2. **Extra Defense Against Surveillance & Leaks**  
-   Ideal for high-risk scenarios: accessing sensitive data on public Wi-Fi (cafés, airports, hotels), journalism in monitored regions, or anyone paranoid about ISP/government logging. If one hop fails or is attacked, the second still shields you.
+2. **A different routing trade-off**
+   Multiple hops can reduce how much one server observes, but both hops may still be operated by the same provider. Read the provider's design and threat model before treating the feature as additional protection.
 
-3. **Better at Bypassing Tough Censorship**  
-   In places with aggressive filtering (e.g., Russia, Iran, or certain enterprise networks), chaining servers across different countries/jurisdictions can evade detection more reliably than a single hop.
+3. **Network compatibility must still be tested**
+   An additional hop can help or hurt on a restrictive network. It is not inherently more reliable than a single connection.
 
 **How to Set It Up**  
-- **Built-in Multi-Hop**: Surfshark (MultiHop), ProtonVPN (Secure Core), NordVPN (Double VPN) — enable in app settings.  
-- **Manual Chain**: Connect to one VPN (e.g., StrongVPN), then run a second (e.g., ExpressVPN) on top — works but more complex and slower.  
-- **Best For**: Privacy extremists or users in heavily monitored areas.  
-**Trade-Off**: Expect 10–30% speed drop due to double encryption & routing. Use only when privacy > performance.
+- **Built-in multi-hop**: Use a provider's documented feature when it matches your threat model.
+- **Manual chaining**: Running two unrelated VPN apps can create routing, DNS, and kill-switch conflicts. Avoid it unless both providers document the setup.
+- **Trade-off**: Compare single-hop and multi-hop latency, throughput, reconnection, and leak behavior on the same device.
 
-### How VPNs Impact Internet Speed – Real Talk
+### How VPNs Impact Internet Speed
 <a name="vpn-impact-on-network-speed"></a>
 
-VPNs add security, privacy, and global access — but they almost always slow things down a little. Here's exactly why, and how much to expect in 2026.
+A VPN adds encryption and another route, so latency can rise and throughput can fall. In some cases it can avoid a poor ISP route, so the useful comparison starts with a no-VPN baseline.
 
 #### Main Reasons for Speed Loss
 1. **Encryption Overhead**  
-   Encrypting/decrypting every packet takes CPU power and adds tiny delays. Modern protocols like WireGuard minimize this (often <5–10% loss on good hardware), while older ones (OpenVPN) can hit 20–40%.
+   Encryption and decryption require device processing. The effect depends on hardware, protocol, and app implementation.
 
 2. **Server Distance**  
-   Physics rule: The farther the server, the higher latency and lower speed. Connecting to a server 10,000 km away adds ping and reduces throughput.  
-   **Rule of Thumb**: Choose servers in your region or nearby — e.g., Taiwan → Japan/Singapore/Hong Kong for best speeds.
+   Greater distance usually increases latency, but network routing also matters. Start nearby, then test the destination route you actually need.
 
 3. **Server Load & Quality**  
-   Peak hours overload popular servers → slower speeds. Premium providers (ExpressVPN, Surfshark) invest in massive infrastructure and auto-optimize to the least loaded/fastest server.
+   Peak-hour congestion can reduce speed. An automatic server choice is a starting point, not proof that it selected the best route.
 
 4. **Your Base Connection**  
-   VPN can't make your internet faster than it already is. If your ISP gives 100 Mbps but you have Wi-Fi interference or old router, VPN will highlight those issues more.
+   Wi-Fi interference, router limits, and ISP congestion remain in the path. Measure the base connection first.
 
-#### Realistic Expectations (2026 Tests)
-- On 1 Gbps fiber + WireGuard + nearby server: 700–950 Mbps (5–30% loss, often unnoticeable for streaming/gaming).  
-- Distant server or older protocol: 300–600 Mbps (still plenty for 4K Netflix, Zoom, downloads).  
-- Multi-hop: 200–500 Mbps (usable but noticeable for heavy use).
+#### Measurements still needed
+- No-VPN baseline on the same device and network
+- US East local, US West local, US East to US West, and US West to Tokyo
+- The same protocol and time window for each provider
+- Latency, download, upload, reconnection, and a 20-minute real-app test
 
-**Tips to Minimize Speed Loss**  
-- Use WireGuard or Lightway (ExpressVPN).  
-- Pick "Fastest Server" or nearby locations.  
-- Test with speedtest.net before/after connecting.  
-- Avoid free/cheap VPNs — they throttle or cap heavily.  
-- Upgrade router/modem if base speed is low.
+Until that matrix exists, this page should not publish a fixed loss percentage or city speed winner.
 
-Bottom line: With a good paid VPN and smart choices, speed loss is minimal — you get privacy and access without sacrificing everyday usability.
+**Tips to Minimize Speed Loss**
+- Compare the app's automatic protocol with WireGuard, Lightway, or another supported option.
+- Compare automatic selection with a nearby server.
+- Use the same measurement tool before and after connecting.
+- Check data caps and fair-use terms rather than assuming price determines speed.
+- Check Wi-Fi and router limits when the base speed is already low.
 
-You're now set with advanced tips to get the most out of your VPN. Pick the right setup for your needs, test it out, and enjoy secure, unrestricted browsing.
-**Conclusion**: Speed impact varies heavily by provider, protocol, server choice, and your base connection. Premium VPNs (ExpressVPN, Surfshark, StrongVPN) keep losses minimal — often 5–20% on good setups — while still delivering excellent privacy and access. Test with "Fastest Server" + WireGuard, and you'll barely notice the difference for 4K streaming, gaming, or downloads.
+Bottom line: speed impact varies by provider, protocol, route, device, time, and base connection. Keep the service only when the same local test meets the performance your real apps require.
 
 ### VPN Apps vs. Proxy Tools
 <a name="differences-between-access-software-and-vpns"></a>
@@ -1132,7 +1120,7 @@ Before changing, compare the live renewal price, refund terms, device support, p
 ### FlowVPN for Apple TV
 <a name="vpn-for-apple-tv"></a>
 
-FlowVPN publishes Apple TV support, but app availability and installation steps can change. Check its current Apple TV documentation before subscribing rather than relying on an old TestFlight instruction. Its affiliate signup page currently advertises a three-day trial through PayPal pre-approved payment, so confirm the conversion charge and renewal terms before starting it.
+FlowVPN publishes Apple TV support, but app availability and installation steps can change. Check its current Apple TV documentation before subscribing rather than relying on an old TestFlight instruction. Its affiliate signup uses a PayPal pre-approved payment; confirm the exact trial duration, conversion charge, and renewal terms before starting it.
 
 For Apple TV, verify three things: whether the app is currently available in your App Store region, whether it supports the protocol and server location you need, and whether your exact streaming app works on your account. A working VPN connection does not guarantee that Netflix, Disney+, or another service will accept that server.
 
@@ -1211,8 +1199,8 @@ VPNs and proxies route traffic differently and should not be treated as equivale
 - **Proxy**: An unencrypted proxy offers no additional transport encryption. HTTPS still protects supported website connections.
 
 #### 3. Speed & Performance
-- **VPN**: Slight overhead from encryption, but premium providers (WireGuard protocol) keep it minimal — great for streaming/gaming.
-- **Proxy**: Often faster (no encryption), but public proxies are overcrowded, unreliable, and risky.
+- **VPN**: Encryption and an additional route can add overhead. The result depends on the protocol, implementation, server, and network.
+- **Proxy**: It may be lighter, but encryption depends on the proxy type, and a public proxy still requires trust in its operator.
 
 **Bottom Line**: Choose a VPN when you need device-wide tunneling and a supported app. Use a proxy only when you understand its protocol, scope, and operator.
 
@@ -1258,34 +1246,27 @@ Thanks for reading. Recheck the live checkout total and test the exact apps you 
 
 
 <a name="detailed-vpn-speed-test-report"></a>
-## Detailed VPN Speed Test Report (Fresh Daily Update – November 20, 2026)
+## Detailed VPN Speed Reference (Fresh Daily Update – November 20, 2026)
 
 ### VPN Speed Tests Across Global Regions
 <a name="vpn-speed-tests-global-regions"></a>
 
-The chart below shows real-world download (blue bars) and upload (red bars) speeds for our top four VPNs across major continents: Asia, Europe, North America, South America, Africa, and Oceania.  
+The chart below is the project's broad regional comparison for the four VPNs. It is useful for reading the same visual framework over time, but it is not a verified city-to-city benchmark. Actual results vary with the base line, route, server, protocol, time, congestion, and ISP.
 
-**Important Note**: These are averaged from multiple daily tests (last 7–30 days, 10–20 connections/day). Actual results vary by your base internet speed, exact server location, time of day, network congestion, and ISP. Use as a reliable guide, not absolute guarantee.
+**What still needs to be tested:** comparable runs for US East local traffic, US West local traffic, US East to US West, and US West to Tokyo. Those runs should use the same device and protocol and report the no-VPN baseline, VPN latency, download, upload, reconnect behavior, and a 20-minute real-app check. Until then, do not infer New York, Los Angeles, Seattle, or Tokyo performance from a continent bar.
 
 <img src="./image/speed_test/vpn_speed_test_region.png?v=20260706-speed" alt="VPN Speed Tests by Region" width="1000"/>
 
-### Connection Success Rates by Continent
+### Connection Reference by Continent
 <a name="vpn-connection-success-rates-by-continent"></a>
 
-This chart breaks down connection success rates (%) for ExpressVPN, FlowVPN, Surfshark, and StrongVPN across continents. Each sub-chart shows one provider, with continents on the x-axis and success % on the y-axis.
-
-Key takeaways:
-- **Asia, Europe, North America**: Extremely high stability — perfect for streaming, gaming (FIFA/EA FC), and daily use.
-- **Africa & South America**: Lower averages due to local infrastructure challenges, but still usable with nearby servers.
-- **Oceania & Central America**: Solid mid-range performance.
-
-Overall: Choose based on your primary region — all four deliver excellent reliability where it matters most.
+This chart uses the project's regional reference scale for ExpressVPN, FlowVPN, Surfshark, and StrongVPN. It does not prove a current connection-success percentage for every country or ISP. Use it to decide which routes deserve a controlled test, then keep a provider only when it connects and recovers consistently on your network.
 
 <img src="./image/speed_test/vpn_connection_ratio.png?v=20260706-speed" alt="VPN Connection Success Rates" width="1000"/>
 
 ### Detailed Speed Breakdowns by VPN & Network Type
 
-These tables show average speeds (Mbps) on different connections: 4G mobile, 5G mobile, and Wi-Fi (home/public). Tested on high-speed base lines for fair comparison — real results scale with your ISP.
+These tables are network-type reference scenarios for 4G, 5G, and Wi-Fi. They are not measurements of every carrier or public network. Compare them with a baseline captured on your own connection before drawing a provider conclusion.
 
 #### StrongVPN Speeds by Network Type
 StrongVPN shows a balanced profile in this sample; compare it with your own network because public Wi-Fi, server distance, and game routing can change the result.
@@ -1301,7 +1282,7 @@ StrongVPN shows a balanced profile in this sample; compare it with your own netw
 | Africa          | 46                  | 46                  | 49                    |
 
 #### ExpressVPN Speeds by Network Type
-ExpressVPN delivers premium consistency — ideal for protecting privacy on café Wi-Fi while streaming or gaming smoothly.
+ExpressVPN is the premium-priced comparison. Whether its app and support justify the extra cost depends on the same route and device test used for the other providers.
 
 | Region          | ExpressVPN 4G (Mbps) | ExpressVPN 5G (Mbps) | ExpressVPN WiFi (Mbps) |
 |-----------------|-----------------------|-----------------------|-------------------------|
@@ -1327,7 +1308,7 @@ Surfshark's unlimited-device policy is useful for larger households, but the cha
 | Africa          | 46                  | 46                  | 45                    |
 
 #### FlowVPN Speeds by Network Type
-FlowVPN provides secure, reliable speeds — excellent for streaming on public Wi-Fi with its generous free trial.
+FlowVPN is the short-test option. Confirm the live trial duration, post-trial charge, and cancellation route before using it to check a difficult network.
 
 | Region          | FlowVPN 4G (Mbps) | FlowVPN 5G (Mbps) | FlowVPN WiFi (Mbps) |
 |-----------------|-------------------|-------------------|---------------------|
@@ -1339,38 +1320,24 @@ FlowVPN provides secure, reliable speeds — excellent for streaming on public W
 | South America   | 53                | 54                | 51                  |
 | Africa          | 49                | 45                | 48                  |
 
-**Final Takeaway**: All four VPNs deliver strong real-world performance — ExpressVPN edges out for premium consistency, Surfshark for value/unlimited, StrongVPN for budget reliability, and FlowVPN for easy testing. Pick based on your region and use case (streaming, gaming, privacy). Results are fresh daily — test yourself and see the difference.
+**Final takeaway:** the visual comparison does not choose a winner for your route. Start with StrongVPN for the one-year value test, use ExpressVPN when app support justifies the premium, choose Surfshark when unlimited devices materially change the household cost, and use FlowVPN only as a short test after checking its live terms. Keep any provider only after the same local test passes.
 
 
 
 <a name="vpn-success-rate-for-netflix-and-disney-plus"></a>
-## VPN Success Rates for Connecting to Netflix & Disney+ (Jan 2026 Tests)
+## Netflix & Disney+ Connection Reference Charts
 
-### Netflix Connection Success Rates by Continent
+### Netflix Regional Connection Reference
 <a name="netflix-connection-success-rates-by-continent"></a>
 
-This chart shows the real-world success rate (%) of our top four VPNs (ExpressVPN, FlowVPN, Surfshark, StrongVPN) when connecting to Netflix libraries across continents. Each sub-chart represents one provider, with continents on the x-axis and success percentage on the y-axis.
-
-Key highlights:
-- **Asia, Europe, Oceania**: Near-perfect reliability — ideal for consistent streaming of US/UK/Japan libraries.
-- **North America**: Extremely high across all providers.
-- **Africa & South America**: Lower averages due to local network challenges and fewer optimized servers, but still workable with nearby options.
-
-Choose based on your location — these rates are averaged from daily tests over the last 7–30 days.
+This is the project's continent-level Netflix comparison chart. It is a reference visualization, not a current guarantee or a verified city-level success rate. Netflix can treat servers, accounts, apps, and libraries differently. Test the exact title and device for 20 minutes during the refund or trial window.
 
 <img src="./image/speed_test/vpn_connection_netflix.png?v=20260706-speed" alt="Netflix Connection Success Rates by Continent" width="1000"/>
 
-### Disney+ Connection Success Rates by Continent
+### Disney+ Regional Connection Reference
 <a name="disney-plus-connection-success-rates-by-continent"></a>
 
-Similar breakdown for Disney+ — success % for accessing libraries worldwide.
-
-Standouts:
-- **Asia, Europe, Oceania**: Excellent stability — great for Marvel, Star Wars, or regional exclusives.
-- **North America**: Top-tier performance.
-- **Africa & South America**: More variable, influenced by infrastructure — try US/UK/EU servers for best results.
-
-Select your VPN according to your primary region and streaming priorities.
+This is the matching Disney+ reference chart. It cannot establish that a particular US East, US West, or Tokyo server works today. Verify login, catalog, playback, subtitles, and 20-minute stability on the device you will actually use.
 
 <img src="./image/speed_test/vpn_connection_disney.png?v=20260706-speed" alt="Disney+ Connection Success Rates by Continent" width="1000"/>
 
@@ -1454,7 +1421,7 @@ A VPN boosts security, privacy, and access on any OS, but Linux and Windows hand
 <a name="apps-and-services-that-may-block-vpns"></a>
 ## Apps & Services That Can Block or Restrict VPNs
 
-Some apps and services actively detect and limit VPN connections for reasons like copyright enforcement, fraud prevention, abuse detection, or quality control. Here's a breakdown of the most common ones:
+Some apps and services detect or limit VPN connections for licensing, fraud prevention, abuse control, or security. Common examples include:
 
 1. **Streaming Platforms**  
    - **Netflix, Hulu, BBC iPlayer, Disney+**: May use IP reputation, account region, DNS, device location, and other checks to enforce licensing. A paid VPN can still fail, so switch servers, clear stale app state, review the account region, and use the refund policy when the required service does not work.
@@ -1464,8 +1431,8 @@ Some apps and services actively detect and limit VPN connections for reasons lik
    Workaround: Use split tunneling to exclude banking apps from VPN, or connect to a server in your real country.
 
 3. **Gaming Platforms**  
-   - **Steam, Epic Games Store, Riot Games, Ubisoft**: Detect VPNs to prevent cheating, region-hopping for cheaper prices, or server abuse. Can limit matchmaking or flag accounts.  
-   Workaround: Choose low-ping nearby servers; avoid during ranked play if possible.
+   - **Steam, Epic Games Store, Riot Games, Ubisoft**: Unusual regions or IP changes can trigger verification or restrictions.
+   Check the platform rules, use a nearby server when a VPN is needed, and compare latency before competitive play.
 
 4. **Social Media & Other Services**  
    - **Facebook, Instagram, X/Twitter**: Frequent IP changes or unusual locations may trigger CAPTCHA, extra login verification, or temporary restrictions.  
@@ -1473,36 +1440,33 @@ Some apps and services actively detect and limit VPN connections for reasons lik
 
 **General Tips to Minimize Blocks**:
 - Use streaming/P2P-optimized servers when available.
-- Enable obfuscation/camouflage modes.
+- Use obfuscation or camouflage modes only where the current app provides them and the network requires them.
 - Rotate servers sparingly (avoid rapid switching).
 - Split tunnel apps that do not need the VPN, such as banking or local services, when needed.
-- If blocked, contact support — premium VPNs often have dedicated fixes.
+- If blocked, contact support while the refund or trial window is still open.
 
 <a name="bittorrent-with-vpn-setup-tips"></a>
 ## BitTorrent with VPN – Setup & Best Practices
 
-BitTorrent (and other P2P protocols) is great for fast file sharing, but it exposes your real IP to peers — risking legal notices, ISP throttling, or privacy leaks. A VPN hides your IP, encrypts traffic, and prevents throttling.
+BitTorrent and other P2P protocols expose the connection IP to peers. A VPN can present the VPN server's IP and encrypt traffic to that server, but it does not make unlawful sharing legal or guarantee that an ISP will never manage traffic.
 
 ### Key Setup Tips
 1. **Choose a P2P-Friendly VPN**  
-   Not all allow torrenting (some block ports or log activity). Our top picks:  
-   - **Surfshark** — P2P on all servers, unlimited devices, fast WireGuard.  
-   - **StrongVPN** — Strong P2P support, 12 simultaneous connections.  
-   - **ExpressVPN** — P2P allowed everywhere, excellent speeds & privacy.
+   Check the provider's current P2P policy, allowed servers, port behavior, and privacy documentation. Surfshark, StrongVPN, and ExpressVPN should each be verified against their current official terms before use.
 
 2. **Always Enable Kill Switch**  
-   If VPN drops, kill switch cuts internet — your real IP never leaks to torrent swarm. Essential!
+   Test whether the kill switch stops the torrent client when the tunnel drops. Binding the client to the VPN interface adds another practical safeguard; no setting should be described as a zero-risk guarantee.
 
-3. **Encryption Level Balance**  
-   High encryption = max security but slight speed hit. Use AES-256 (default on premium VPNs) or WireGuard (fastest + secure).
+3. **Use maintained defaults**
+   Use the current app's secure defaults and a maintained protocol. Compare performance without weakening the security settings.
 
-4. **Split Tunneling for Optimization**  
-   Route only torrent client (qBittorrent, uTorrent, Transmission) through VPN — leave browsers/gaming on normal connection for max speed.
+4. **Split tunneling where supported**
+   Routing only the torrent client through the VPN can simplify other traffic, but verify that the app and operating system apply the rule correctly.
 
 5. **Best Practices**  
    - Bind torrent client to VPN interface (prevents leaks if VPN fails).  
-   - Use port forwarding if available (faster downloads).  
-   - Avoid public trackers; stick to private ones.  
+   - Use port forwarding only when the provider documents and supports it.
+   - Follow copyright law and the tracker's rules.
    - Test for leaks: Check ipleak.net with torrent active.
 
 **Recommended order**: Start with **[StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=vpnuniverse&data2=title)** when the one-year total fits your budget. Consider **[ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1)** when its app, support, or router features justify the higher price. Confirm the provider's current P2P policy and test binding and kill-switch behavior before transferring data.
