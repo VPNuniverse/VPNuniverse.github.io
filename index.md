@@ -824,6 +824,13 @@ You now have a practical setup checklist. Test speed, streaming, banking, work a
 These step-by-step tutorials walk you through downloading, installing, and connecting on common devices. We use Windows/Mac examples, but the process is similar for Android/iOS/Linux — just download from the official app store or site. Some links are affiliate links; the practical test is whether the app works well on your real devices.
 
 ### StrongVPN Installation Tutorial
+<!-- YOUTUBE_TUTORIAL_EN_STRONGVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/-3-Rc1HOsHg" title="How to Install StrongVPN on Windows" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+**Video:** [Watch StrongVPN setup on YouTube](https://youtu.be/-3-Rc1HOsHg) · [Open the StrongVPN offer used in this guide](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=vpnuniverse&data2=title)
+<!-- YOUTUBE_TUTORIAL_EN_STRONGVPN_END -->
+
 After purchasing via our link, log in to your account dashboard to download.
 
 #### Step 1: Download from Official Site
@@ -843,6 +850,13 @@ Use "Best Available Location" for an automatic choice, or select the country you
 <img src="./image/strong/3.PNG" alt="StrongVPN Server Selection" width="1000"/>
 
 ### ExpressVPN Installation Tutorial
+<!-- YOUTUBE_TUTORIAL_EN_EXPRESSVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/h3PXEmaFmjY" title="How to Install ExpressVPN on Windows" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+**Video:** [Watch ExpressVPN setup on YouTube](https://youtu.be/h3PXEmaFmjY) · [Open the ExpressVPN offer used in this guide](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1)
+<!-- YOUTUBE_TUTORIAL_EN_EXPRESSVPN_END -->
+
 ExpressVPN provides a guided setup flow on supported platforms.
 
 #### Step 1: Buy & Get Activation Code
@@ -863,6 +877,13 @@ Click the power button and use Smart Location or select the country you need. Wh
 <img src="./image/exp/7.PNG" alt="ExpressVPN Connected" width="1000"/>
 
 ### Surfshark Installation Tutorial
+<!-- YOUTUBE_TUTORIAL_EN_SURFSHARK_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ejDkafYUTqo" title="How to Install Surfshark on Windows" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+**Video:** [Watch Surfshark setup on YouTube](https://youtu.be/ejDkafYUTqo) · [Open the Surfshark offer used in this guide](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en)
+<!-- YOUTUBE_TUTORIAL_EN_SURFSHARK_END -->
+
 Surfshark's main distinction in this comparison is unlimited simultaneous connections.
 
 #### Step 1: Download & Install
@@ -879,6 +900,13 @@ Click "Quick-connect" or choose a location from the sidebar. After the status ch
 <img src="./image/surfshark/7.png" alt="Surfshark Connected" width="1000"/>
 
 ### FlowVPN Installation Tutorial
+<!-- YOUTUBE_TUTORIAL_EN_FLOWVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/rN2Ng-8hsx4" title="How to Install the New FlowVPN Windows App" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+**Video:** [Watch FlowVPN setup on YouTube](https://youtu.be/rN2Ng-8hsx4) · [Open the FlowVPN offer used in this guide](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github)
+<!-- YOUTUBE_TUTORIAL_EN_FLOWVPN_END -->
+
 Useful for a focused short trial after confirming the exact end time and post-trial charge.
 
 #### Step 1: Download
