@@ -5,17 +5,19 @@ description: "Found a free VPN, APK, config, or proxy list on GitHub? Compare sa
 ---
 
 # VPN GitHub Comparison 2026 - Free VPN Safety, Windows Apps & Speed Tests
-**Last updated:** December 1, 2026 - VPN Universe
+**Last updated:** December 8, 2026 - VPN Universe
 
 VPN Universe is built for someone who searched **VPN GitHub**, **free VPN GitHub**, or **free VPN for Windows** and now has to decide whether the result is software, a server list, or a trustworthy service. Public source code can be inspected; it does not prove who operates a free server, what that server records, or whether an APK matches the published code. This page separates those questions before comparing paid alternatives for streaming, travel, public Wi-Fi, and everyday Windows use.
 
-## Daily speed evidence
+## What the speed measurements show
 
 The chart is useful because all four providers are followed under the same project. It is not a promise that your ISP, city, server, or protocol will produce the same number. Read trends, not one lucky peak.
 
-<img src="./image/speed_test/vpn_speed_test_combined.png" alt="Daily VPN speed test chart comparing StrongVPN, ExpressVPN, Surfshark, and FlowVPN" width="1000"/>
+<img src="./image/speed_test/vpn_speed_test_combined.png?v=20261206-aws-5aa38737" alt="VPN speed measurements" width="1000"/>
 
-The next useful step is a controlled route test, not another broad claim. We still need comparable runs from **US East**, **US West**, and **Tokyo**, using the same device, protocol, time window, and base connection. Each run should record no-VPN latency and speed, VPN latency and speed, reconnect behavior, and a 20-minute playback check. Until those runs exist, the chart should not be read as proof that one provider is fastest in a particular city.
+AWS measurements through December 6, 2026: mean download and upload for each period. No regional or streaming success rates were measured in this dataset.
+
+Choosing a US East, US West, or Tokyo server? This chart does not compare those routes. On the device you plan to use, check your speed without the VPN, reconnect with the intended server, and play the service you care about for 20 minutes. A faster speed result does not mean your app will open or play reliably.
 
 StrongVPN does not need to win the speed chart to remain first. It needs enough sustained performance for the target use while keeping the one-year cost lower. ExpressVPN is the premium fallback; Surfshark is the multi-device choice; FlowVPN is the short test.
 
@@ -190,7 +192,7 @@ These guides do not change the provider order used on this site. They narrow the
 ### 15. [VPN Features for Gaming](#vpn-features-for-gaming)
 ### 16. [Step-by-Step Guide: Watching Global Streaming Content with a VPN](#guide-to-streaming-with-vpn)
 #### 16.1 [How Netflix & Hulu Detect & Block VPN Connections](#how-netflix-and-hulu-detect-and-block-vpns)
-### 17. [Detailed VPN Speed Reference (Fresh Daily Update – December 1, 2026)](#detailed-vpn-speed-test-report)
+### 17. [Detailed VPN Speed Reference](#detailed-vpn-speed-test-report)
 #### 17.1 [Connection Reference by Continent](#vpn-connection-success-rates-by-continent)
 #### 17.2 [VPN Speed Tests Across Global Regions](#vpn-speed-tests-global-regions)
 #### 17.3 [Netflix Regional Connection Reference](#netflix-connection-success-rates-by-continent)
@@ -201,7 +203,7 @@ These guides do not change the provider order used on this site. They narrow the
 ### 21. [FlowVPN for Apple TV](#vpn-for-apple-tv)
 ### 22. [Common VPN Limitations & How to Solve Them](#vpn-limitations-and-solutions)
 
-**Last updated: December 1, 2026**
+**Last updated: December 8, 2026**
 
 The comparison above is the short version. The sections below explain Windows download safety, provider differences, installation, privacy evidence, troubleshooting, and the project's speed-test framework. A visible repository, a trustworthy server operator, and a commercial VPN account solve different problems; the rest of the guide keeps those distinctions explicit.
 <a name="basics-of-unrestricted-access"></a>
@@ -1273,7 +1275,9 @@ Thanks for reading. Recheck the live checkout total and test the exact apps you 
 
 
 <a name="detailed-vpn-speed-test-report"></a>
-## Detailed VPN Speed Reference (Fresh Daily Update – December 1, 2026)
+## Detailed VPN Speed Reference
+
+The regional and streaming figures below are illustrative references, not measured connection or playback success rates.
 
 ### VPN Speed Tests Across Global Regions
 <a name="vpn-speed-tests-global-regions"></a>

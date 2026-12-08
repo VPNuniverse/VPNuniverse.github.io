@@ -1,15 +1,15 @@
 ---
 layout: default
-title: "Best VPN for Streaming 2026 - Netflix, Disney+, Hulu & Daily Speed Tests"
-description: "A practical streaming VPN comparison for US and Canada users, using daily VPN Universe speed charts, Netflix and Disney+ connection checks, and VPN deal links."
+title: "Best VPN for Streaming 2026 - Netflix, Disney+, Hulu & Speed Measurements"
+description: "A streaming VPN comparison for US and Canadian readers, with speed records, a playback checklist, and VPN deal links."
 ---
 
-# Best VPN for Streaming 2026 - Netflix, Disney+, Hulu & Daily Speed Tests
-**Last updated:** November 20, 2026 - VPN Universe
+# Best VPN for Streaming 2026 - Netflix, Disney+, Hulu & Speed Measurements
+**Last updated:** December 8, 2026 - VPN Universe
 
 If you want a VPN mainly for streaming, the question is not just "which VPN is fastest?" A good streaming VPN needs stable speeds, working apps, reliable server switching, and enough consistency for Netflix, Disney+, Hulu, Max, Prime Video, YouTube TV, ESPN+, and other services that frequently block shared VPN IPs.
 
-This page is a focused streaming add-on to the main [VPN Universe comparison](../). It uses the same VPN group, affiliate deals, daily speed chart, and streaming connection charts already tracked by this project.
+This page is a focused streaming add-on to the main [VPN Universe comparison](../). It uses the same VPN group, affiliate deals, AWS speed chart, and streaming connection charts already tracked by this project.
 
 > Update: the main streaming comparison is now also included directly on the VPN Universe homepage for easier navigation. Start with [Best VPN for Streaming on GitHub](../#best-vpn-for-streaming-on-github), then use this page as the longer supporting guide.
 
@@ -64,11 +64,13 @@ Quick Disney+ test plan: install the VPN, connect to a nearby US or Canada serve
 
 <img src="../image/streaming/vpn-streaming-device-map.png" alt="Best VPN setup method by streaming device" width="1000"/>
 
-## Daily Streaming VPN Speed Chart
+## VPN Speed Measurements for Streaming
 
 For streaming, raw peak speed is less important than consistency. HD video normally needs far less bandwidth than a speed test number suggests, but unstable VPN routes can still cause buffering, login errors, and repeated server switching.
 
-<img src="../image/speed_test/vpn_speed_test_combined.png" alt="Daily VPN speed test chart for streaming VPN comparison" width="1000"/>
+<img src="../image/speed_test/vpn_speed_test_combined.png?v=20261206-aws-5aa38737" alt="VPN speed measurements" width="1000"/>
+
+AWS measurements through December 6, 2026: mean download and upload for each period. No regional or streaming success rates were measured in this dataset.
 
 The chart does not yet answer the most useful route questions. We still need like-for-like tests for US East, US West, and Tokyo, including the no-VPN baseline, VPN latency, download and upload, server reconnection, and 20 minutes of playback on the same account and device. Treat the current graphic as a broad comparison until those route results exist.
 
@@ -238,4 +240,4 @@ In the US and Canada, using a VPN is generally legal. However, streaming platfor
 
 If streaming is your priority, choose based on stability, app quality, device support, and refund flexibility. Start with [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=streaming&data2=bottom) for the one-year value test. Use [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1) when premium support justifies the higher price, [Surfshark](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en) for unlimited household devices, and [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) only for a short PayPal-authorized compatibility test.
 
-Return to the main [VPN Universe daily VPN comparison](../).
+Return to the main [VPN Universe comparison](../).
