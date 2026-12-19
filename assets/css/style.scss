@@ -210,7 +210,115 @@ body {
   border-width: 1px !important;
 }
 
+.vpn-offers {
+  margin-block: 24px 32px;
+}
+
+.vpn-offer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.vpn-offer {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--offer-border);
+  border-top: 3px solid var(--offer-ink);
+  border-radius: 8px;
+  background: var(--offer-surface);
+}
+
+.vpn-offer--strong {
+  --offer-ink: #0c604e;
+  --offer-surface: #eef7f2;
+  --offer-border: #b0d0c3;
+  --offer-paid: 12;
+}
+
+.vpn-offer--express {
+  --offer-ink: #9c352e;
+  --offer-surface: #fff2ef;
+  --offer-border: #e4bbb3;
+  --offer-paid: 24;
+}
+
+.main-content .vpn-offer p {
+  margin: 0 !important;
+}
+
+.vpn-offer-name {
+  color: var(--offer-ink);
+  font-weight: 800;
+}
+
+.vpn-offer-price strong {
+  display: block;
+  color: var(--site-heading);
+  font-size: 1.65rem;
+  line-height: 1.2;
+}
+
+.vpn-offer-term,
+.vpn-offer-billing,
+.vpn-offers-note {
+  color: var(--site-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.vpn-offer-term {
+  display: grid;
+  gap: 5px;
+}
+
+.vpn-offer-timeline {
+  display: grid;
+  grid-template-columns: repeat(28, minmax(0, 1fr));
+  overflow: hidden;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--offer-border);
+}
+
+.vpn-offer-paid {
+  grid-column: span var(--offer-paid);
+  background: var(--offer-ink);
+}
+
+.vpn-offer-bonus {
+  grid-column: span 4;
+  background: #ca7060;
+}
+
+.main-content .vpn-offer .vpn-offer-action {
+  margin-top: auto !important;
+  padding-top: 4px;
+}
+
+.main-content .vpn-offer a.vpn-offer-link {
+  display: inline-block;
+  max-width: 100%;
+  padding: 7px 12px;
+  border-radius: 5px;
+  background: var(--offer-ink);
+  color: #fff !important;
+  line-height: 1.5;
+}
+
+.main-content .vpn-offer a.vpn-offer-link:hover,
+.main-content .vpn-offer a.vpn-offer-link:focus-visible {
+  text-decoration: underline !important;
+}
+
 @media (max-width: 720px) {
+  .vpn-offer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .page-header {
     padding: 3.2rem 1rem 3rem !important;
   }

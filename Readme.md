@@ -9,6 +9,35 @@ description: "Found a free VPN, APK, config, or proxy list on GitHub? Compare sa
 
 VPN Universe is built for someone who searched **VPN GitHub**, **free VPN GitHub**, or **free VPN for Windows** and now has to decide whether the result is software, a server list, or a trustworthy service. Public source code can be inspected; it does not prove who operates a free server, what that server records, or whether an APK matches the published code. This page separates those questions before comparing paid alternatives for streaming, travel, public Wi-Fi, and everyday Windows use.
 
+<!-- EN_VPN_OFFERS_START -->
+<section id="en-vpn-offers" class="vpn-offers" aria-label="StrongVPN and ExpressVPN offers">
+  <p><strong>How to choose:</strong> Start with StrongVPN if you only want to pay for one year. ExpressVPN Basic has a lower introductory monthly rate, but you pay for a longer term up front.</p>
+  <div class="vpn-offer-grid">
+    <article id="en-strongvpn-offer" class="vpn-offer vpn-offer--strong" aria-labelledby="en-strongvpn-offer-name">
+      <p id="en-strongvpn-offer-name" class="vpn-offer-name">StrongVPN annual offer</p>
+      <p class="vpn-offer-price"><strong>US$47.69</strong> upfront for the first year</p>
+      <div class="vpn-offer-term">
+        <span>12 months prepaid</span>
+        <span class="vpn-offer-timeline" aria-hidden="true"><span class="vpn-offer-paid"></span></span>
+      </div>
+      <p class="vpn-offer-billing">About US$3.97/month. Renews at US$89.99/year.</p>
+      <p class="vpn-offer-action"><a class="vpn-offer-link" href="https://strongvpn.com/?tr_aid=60d96b5810e50&amp;chan=w_github_en&amp;data1=vpnuniverse&amp;data2=hero_table" rel="sponsored nofollow noopener" target="_blank">View StrongVPN annual offer</a></p>
+    </article>
+    <article id="en-expressvpn-offer" class="vpn-offer vpn-offer--express" aria-labelledby="en-expressvpn-offer-name">
+      <p id="en-expressvpn-offer-name" class="vpn-offer-name">ExpressVPN Basic offer</p>
+      <p class="vpn-offer-price"><strong>US$83.72</strong> upfront for the first 28 months</p>
+      <div class="vpn-offer-term">
+        <span>24 months prepaid + 4 bonus months</span>
+        <span class="vpn-offer-timeline" aria-hidden="true"><span class="vpn-offer-paid"></span><span class="vpn-offer-bonus"></span></span>
+      </div>
+      <p class="vpn-offer-billing">US$2.99/month equivalent. Renews at US$99.95/year.</p>
+      <p class="vpn-offer-action"><a class="vpn-offer-link" href="https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&amp;shareid=&amp;irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&amp;irgwc=1&amp;afsrc=1" rel="sponsored nofollow noopener" target="_blank">View ExpressVPN Basic offer</a></p>
+    </article>
+  </div>
+  <p class="vpn-offers-note">Public U.S. prices checked Dec. 19, 2026. Taxes and offers may vary at checkout. We may earn a commission through these links.</p>
+</section>
+<!-- EN_VPN_OFFERS_END -->
+
 ## What the speed measurements show
 
 The chart is useful because all four providers are followed under the same project. It is not a promise that your ISP, city, server, or protocol will produce the same number. Read trends, not one lucky peak.
@@ -72,11 +101,11 @@ A free option may be enough for basic browsing. A paid service becomes easier to
 
 ## Price and commitment check
 
-Prices change by landing page, tax, country, and renewal. The figures below separate the project's recorded offer from public prices checked on November 16, 2026. The affiliate checkout is the contract: confirm the live total before paying. Canadian buyers should also check the final CAD conversion and card charge.
+Prices change by landing page, tax, country, and renewal. StrongVPN and ExpressVPN U.S. references were checked on December 19, 2026; the other references below were checked on November 16, 2026. Confirm the live total before paying. Canadian buyers should also check the final CAD conversion and card charge.
 
 | Provider | Reference purchase | Practical reading |
 |---|---|---|
-| [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=vpnuniverse&data2=price) | Current annual checkout reference: US$53.99 for the first year (about US$4.50/month), then US$89.99/year before tax | The clearest one-year value test and clearly cheaper than a normal one-year ExpressVPN purchase |
+| [StrongVPN](https://strongvpn.com/?tr_aid=60d96b5810e50&chan=w_github_en&data1=vpnuniverse&data2=price) | Public U.S. annual offer: US$47.69 for the first year (about US$3.97/month), then US$89.99/year before tax | The clearest one-year value test and clearly cheaper than a normal one-year ExpressVPN purchase |
 | [ExpressVPN](https://www.expressvpn.com/top/homepage?xvcid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&shareid=&irclickid=yKMwqFWTfxyKWsB3AWwmhXdXUkpTX-RFKSOyxU0&irgwc=1&afsrc=1) | Public Basic reference: US$2.99/month; US$83.72 for the first 28 months, then US$99.95/year; tax may apply | Pay the premium for app quality and support, not because the logo alone guarantees your stream |
 | [Surfshark](https://get.surfshark.net/aff_c?offer_id=323&aff_id=5585&source=w_github&aff_sub=en) | Public Starter reference: US$2.49/month; US$67.23 for the first 27 months, plus VAT/tax where applicable | Household value only if you need unlimited devices and accept the longer prepayment |
 | [FlowVPN](https://www.flowvpx.com/sign-up/?locale=en&special=FREETRIAL&r=35-890485.w_github) | Affiliate page: a short trial through a PayPal pre-approved payment; confirm the exact duration, post-trial charge, and cancellation deadline before activation. Public plan reference: US$6.99 monthly, or US$39.99 for the first year and US$49.99/year on renewal | Useful as a short network test or backup only when you can evaluate it immediately |
@@ -265,7 +294,7 @@ The four paid services are compared using the same practical checklist. The char
 
 <img src="./image/speed_test/strong_main.png?v=20260706-speed" alt="StrongVPN Speed Test" width="400"/>
 
-**StrongVPN** is first here because the current annual checkout reference charges US$53.99 for the first year (about US$4.50 per month) and renews at US$89.99 per year before tax. That is a simpler one-year commitment than the long introductory terms commonly advertised by larger competitors. Confirm tax, renewal, payment methods, and the final total at checkout.<br>
+**StrongVPN** is first here because its public U.S. annual offer is US$47.69 for the first year (about US$3.97 per month), with renewal at US$89.99 per year before tax. That is a simpler one-year commitment than the long introductory terms commonly advertised by larger competitors. Confirm tax, renewal, payment methods, and the final total at checkout.<br>
 
 The provider offers apps and setup material for common desktop, mobile, TV, and router environments. Streaming access changes frequently, so treat any named service as something to test during the refund window rather than a permanent promise.  
 
