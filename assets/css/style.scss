@@ -54,23 +54,22 @@ $hr-border-color: #eff0f1 !default;
 /* ===== English VPN Site Theme / Clean Global Style ===== */
 
 :root {
-  --site-bg-start: #f1f5f9;
-  --site-bg-end: #ffffff;
-  --site-primary: #0f766e;
-  --site-primary-dark: #115e59;
-  --site-primary-soft: #ccfbf1;
-  --site-heading: #0f172a;
-  --site-text: #1e293b;
-  --site-muted: #64748b;
-  --site-border: #cbd5e1;
+  --site-bg: #fcfdfc;
+  --site-header: #e6f1ec;
+  --site-surface: #f3f8f5;
+  --site-primary: #086557;
+  --site-primary-dark: #10483f;
+  --site-primary-soft: #eaf4ee;
+  --site-heading: #142824;
+  --site-text: #26332f;
+  --site-muted: #405952;
+  --site-border: #d3dfd8;
   --site-card: #ffffff;
-  --site-shadow: 0 14px 38px rgba(15, 23, 42, 0.08);
+  --site-shadow: 0 14px 38px rgba(20, 40, 36, 0.07);
 }
 
 body {
-  background:
-    radial-gradient(circle at top left, rgba(15, 118, 110, 0.13), transparent 32%),
-    linear-gradient(180deg, var(--site-bg-start) 0%, var(--site-bg-end) 360px) !important;
+  background: var(--site-bg) !important;
   color: var(--site-text) !important;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter",
     "Noto Sans", Arial, sans-serif !important;
@@ -78,8 +77,21 @@ body {
 }
 
 .page-header {
-  background-image: linear-gradient(135deg, #0f172a, var(--site-primary-dark)) !important;
+  background: var(--site-header) !important;
+  color: var(--site-heading);
   padding: 4.5rem 1rem 4rem !important;
+}
+
+.page-header .btn {
+  background-color: var(--site-card);
+  border-color: var(--site-primary);
+  color: var(--site-primary-dark);
+}
+
+.page-header .btn:hover {
+  background-color: var(--site-primary-soft);
+  border-color: var(--site-primary-dark);
+  color: var(--site-primary-dark);
 }
 
 .project-name {
@@ -88,7 +100,8 @@ body {
 }
 
 .project-tagline {
-  opacity: 0.92 !important;
+  color: var(--site-muted);
+  opacity: 1 !important;
 }
 
 .main-content {
@@ -101,7 +114,7 @@ body {
   margin: 32px 0 22px !important;
   padding: 30px 28px !important;
   border-radius: 28px !important;
-  background: linear-gradient(135deg, #ffffff 0%, var(--site-primary-soft) 100%) !important;
+  background: var(--site-surface) !important;
   border: 1px solid var(--site-border) !important;
   box-shadow: var(--site-shadow) !important;
   color: var(--site-heading) !important;
@@ -116,7 +129,7 @@ body {
   border-left: 7px solid var(--site-primary) !important;
   border-bottom: 1px solid var(--site-border) !important;
   border-radius: 16px !important;
-  background: linear-gradient(90deg, var(--site-primary-soft), rgba(255,255,255,0)) !important;
+  background: var(--site-primary-soft) !important;
   color: var(--site-heading) !important;
   font-size: 1.62rem !important;
 }
@@ -150,7 +163,7 @@ body {
   margin: 26px auto !important;
   border-radius: 18px !important;
   box-shadow: var(--site-shadow) !important;
-  border: 1px solid rgba(203, 213, 225, 0.9) !important;
+  border: 1px solid var(--site-border) !important;
   background: #fff !important;
 }
 
@@ -188,7 +201,7 @@ body {
   border-left: 6px solid var(--site-primary) !important;
   border-radius: 18px !important;
   box-shadow: var(--site-shadow) !important;
-  color: #334155 !important;
+  color: var(--site-muted) !important;
 }
 
 .main-content div[align="center"] {
