@@ -7,7 +7,7 @@ description: "Found a free VPN, APK, config, or proxy list on GitHub? Compare sa
 # VPN GitHub Comparison 2026 - Free VPN Safety, Windows Apps & Speed Tests
 **Last updated:** December 27, 2026 - VPN Universe
 
-VPN Universe is built for someone who searched **VPN GitHub**, **free VPN GitHub**, or **free VPN for Windows** and now has to decide whether the result is software, a server list, or a trustworthy service. Public source code can be inspected; it does not prove who operates a free server, what that server records, or whether an APK matches the published code. This page separates those questions before comparing paid alternatives for streaming, travel, public Wi-Fi, and everyday Windows use.
+Found a **free VPN for Windows on GitHub**? First check what you are about to run. A VPN client, an installer uploaded by an unknown account, and a list of free servers are three different things. Start from the developer's official download page or the repository it identifies, and use a server you own or a provider you trust. If you are still deciding, see our [Windows download and setup checklist](./free-vpn-github-windows/).
 
 <!-- EN_VPN_OFFERS_START -->
 <section id="en-vpn-offers" class="vpn-offers" aria-label="StrongVPN and ExpressVPN offers">
@@ -60,6 +60,8 @@ StrongVPN does not need to win the speed chart to remain first. It needs enough 
 | Maintained commercial VPN | There is an accountable app, support route, billing record, and refund process | That your exact school Wi-Fi, hotel, or streaming app will work | Test the real network and device during the refund window |
 
 This distinction matters because visible source code and an accountable VPN service are different forms of trust. A repository may let you inspect a client while telling you nothing about the person operating a free server.
+
+**Windows download check:** If SmartScreen flags an unfamiliar installer, don't bypass it just to get the VPN running. Go back to the publisher's official download page and confirm that you have the intended release. If you cannot establish who published the installer or who runs the server, leave it alone. [Microsoft's SmartScreen guidance](https://support.microsoft.com/en-us/office/protect-my-pc-from-viruses) explains what the warning means.
 
 ## Windows VPN projects worth inspecting on GitHub
 
