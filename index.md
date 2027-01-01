@@ -5,7 +5,7 @@ description: "Found a free VPN, APK, config, or proxy list on GitHub? Compare sa
 ---
 
 # VPN GitHub Comparison 2026 - Free VPN Safety, Windows Apps & Speed Tests
-**Last updated:** December 27, 2026 - VPN Universe
+**Last updated:** January 1, 2027 - VPN Universe
 
 Found a **free VPN for Windows on GitHub**? First check what you are about to run. A VPN client, an installer uploaded by an unknown account, and a list of free servers are three different things. Start from the developer's official download page or the repository it identifies, and use a server you own or a provider you trust. If you are still deciding, see our [Windows download and setup checklist](./free-vpn-github-windows/).
 
@@ -173,7 +173,7 @@ For a North American buyer who wants a maintained VPN app without immediately pa
 Affiliate disclosure: this page may earn a commission when you purchase through a link. The order is based on the use case above; the commission does not turn a measured speed result into a guarantee for your network.
 
 <!-- NEWS_START -->
-#### December 27, 2026 VPN, Privacy and Cybersecurity News
+#### January 1, 2027 VPN, Privacy and Cybersecurity News
 - **Firefox 161 adds VPN rules for individual websites**: Where the built-in VPN is available, desktop users can decide which sites should use it. These rules apply to Firefox browsing, not to other apps. [Mozilla release notes](https://www.firefox.com/en-US/firefox/161.0/releasenotes/)
 - **The FTC shares a holiday shopping checklist**: Its November 25 advice covers checking the seller and keeping order records. When buying online, verify the seller before entering payment details rather than relying on a deal link alone. [FTC consumer advice](https://consumer.ftc.gov/consumer-alerts/2026/11/buying-something-online-here-are-some-ways-protect-yourself)
 - **Proton VPN's Firefox extension addresses unexpected sign-outs**: The November 22 update fixes a rare issue that could log users out. This update is for the Firefox extension, not the desktop VPN app. [Firefox Add-ons version history](https://addons.mozilla.org/en-GB/firefox/addon/proton-vpn-firefox-extension/versions/)
@@ -234,7 +234,7 @@ These guides do not change the provider order used on this site. They narrow the
 ### 21. [FlowVPN for Apple TV](#vpn-for-apple-tv)
 ### 22. [Common VPN Limitations & How to Solve Them](#vpn-limitations-and-solutions)
 
-**Last updated: December 27, 2026**
+**Last updated: January 1, 2027**
 
 The comparison above is the short version. The sections below explain Windows download safety, provider differences, installation, privacy evidence, troubleshooting, and the project's speed-test framework. A visible repository, a trustworthy server operator, and a commercial VPN account solve different problems; the rest of the guide keeps those distinctions explicit.
 <a name="basics-of-unrestricted-access"></a>
